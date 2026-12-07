@@ -1,0 +1,74 @@
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="./index.html"
+      >Bukulia <span>.id</span></a
+    >
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNav"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="./index.html">Beranda</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+            >Kategori</a
+          >
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" href="./index.html#katalog">Novel</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="./index.html#katalog">Komik</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="./index.html#katalog"
+                >Pendidikan</a
+              >
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a class="dropdown-item" href="./index.html#katalog"
+                >Semua Kategori</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./detail.html">Detail Buku</a>
+        </li>
+      </ul>
+
+      <form class="d-flex nav-search" role="search">
+        <input
+          class="form-control me-2"
+          type="search"
+          placeholder="Cari buku..."
+        />
+        <button class="btn btn-brand" type="submit">Cari</button>
+      </form>
+
+      <a
+        href="./cart.html"
+        class="btn btn-outline-brand position-relative ms-lg-3 mt-2 mt-lg-0"
+      >
+        Keranjang
+        <span
+          class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle"
+          >3</span
+        >
+      </a>
+      <a href="./checkout.html" class="btn btn-brand ms-lg-2 mt-2 mt-lg-0"
+        >Masuk</a
+      >
+    </div>
+  </div>
+</nav>

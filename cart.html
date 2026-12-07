@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang - Bukulia.id</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="./css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Bukulia<span>.id</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="detail.html">Detail Buku</a></li>
+                <li class="nav-item"><a class="nav-link active" href="cart.html">Keranjang</a></li>
+                <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-4">
+    <h3 class="section-title mb-4">Keranjang Belanja</h3>
+
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0 rounded-4 mb-3">
+                <div class="card-body">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-3 col-md-2">
+                            <img src="https://cdn.gramedia.com/uploads/items/9786024246945_Laut-Bercerita.png" class="img-fluid rounded-3" alt="Laut Bercerita">
+                        </div>
+                        <div class="col-9 col-md-5">
+                            <h6 class="fw-bold mb-1">Laut Bercerita</h6>
+                            <small class="text-muted">Leila S. Chudori</small>
+                            <p class="text-primary fw-bold mb-0 mt-1">Rp92.000</p>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="input-group input-group-sm" style="max-width: 130px">
+                                <button class="btn btn-outline-secondary" type="button">-</button>
+                                <input type="text" class="form-control text-center" value="1">
+                                <button class="btn btn-outline-secondary" type="button">+</button>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2 text-end">
+                            <p class="fw-bold mb-0">Rp92.000</p>
+                            <a href="#" class="small text-danger text-decoration-none"><i class="bi bi-trash"></i> Hapus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm border-0 rounded-4 mb-3">
+                <div class="card-body">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-3 col-md-2">
+                            <img src="https://cdn.gramedia.com/uploads/items/9786020633176_.Atomic_Habit.jpg" class="img-fluid rounded-3" alt="Atomic Habits">
+                        </div>
+                        <div class="col-9 col-md-5">
+                            <h6 class="fw-bold mb-1">Atomic Habits</h6>
+                            <small class="text-muted">James Clear</small>
+                            <p class="text-primary fw-bold mb-0 mt-1">Rp86.400</p>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="input-group input-group-sm" style="max-width: 130px">
+                                <button class="btn btn-outline-secondary" type="button">-</button>
+                                <input type="text" class="form-control text-center" value="2">
+                                <button class="btn btn-outline-secondary" type="button">+</button>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2 text-end">
+                            <p class="fw-bold mb-0">Rp172.800</p>
+                            <a href="#" class="small text-danger text-decoration-none"><i class="bi bi-trash"></i> Hapus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm border-0 rounded-4 mb-3">
+                <div class="card-body">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-3 col-md-2">
+                            <img src="https://cdn.gramedia.com/uploads/product-metas/semv-ptm-e.jpg" class="img-fluid rounded-3" alt="Seporsi Mie Ayam Sebelum Mati">
+                        </div>
+                        <div class="col-9 col-md-5">
+                            <h6 class="fw-bold mb-1">Seporsi Mie Ayam Sebelum Mati</h6>
+                            <small class="text-muted">Brian Khrisna</small>
+                            <p class="text-primary fw-bold mb-0 mt-1">Rp74.400</p>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="input-group input-group-sm" style="max-width: 130px">
+                                <button class="btn btn-outline-secondary" type="button">-</button>
+                                <input type="text" class="form-control text-center" value="1">
+                                <button class="btn btn-outline-secondary" type="button">+</button>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2 text-end">
+                            <p class="fw-bold mb-0">Rp74.400</p>
+                            <a href="#" class="small text-danger text-decoration-none"><i class="bi bi-trash"></i> Hapus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="index.html#katalog" class="btn btn-outline-primary"><i class="bi bi-arrow-left"></i> Lanjut Belanja</a>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card shadow-sm border-0 rounded-4 cart-summary summary-gradient">
+                <div class="card-body">
+                    <h5 class="fw-bold mb-3">Ringkasan Belanja</h5>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">Subtotal (4 buku)</span>
+                        <span>Rp339.200</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">Ongkir</span>
+                        <span class="text-success">GRATIS</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">Pajak (10%)</span>
+                        <span>Rp47.300</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between fw-bold fs-5 mb-3">
+                        <span>Total</span>
+                        <span class="total-amount">Rp373.100</span>
+                    </div>
+                    <a href="checkout.html" class="btn btn-warning w-100 btn-lg fw-bold">
+                        Lanjut ke Pembayaran <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="py-4 mt-5">
+    <div class="container text-center">
+        <h5 class="fw-bold">Bukulia<span style="color: var(--primary);">.id</span></h5>
+        <p class="text-secondary small mb-0">&copy; 2026 Bukulia.id - Tugas Pemrograman Web</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
